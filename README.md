@@ -1,6 +1,6 @@
 # Wagwan! My name is Almaz 🫡
 
-#### Data Scientist | Software Engineer | Hopeful AGI doomer 
+#### Data Satanist | Software Engineer | Hopeful AGI doomer 
 
 I'm a former Petrophysicist, now full time Software Engineer, a solve problems type of guy. <br>
 Current work and research focus on LLM transparency, control and security in high hazard industries;
